@@ -1,0 +1,14 @@
+<% if(locals.cuisineArray && locals.cuisineType) { %>
+  <div class='section_two'>
+    <h3><%= cuisineType %></h3>
+    <p>Introduce:<%= cuisineTypeArray[0].intro %></p>
+    <p>
+      My recommendation:
+      <% cuisineTypeArray[0].dishes.forEach(dish => { %>
+        <a href="<%= currentPath %>/<%= cuisineType %>/<%= dish.name %>" class="item">
+          <%= dish.name %>
+        </a>
+      <% }) %>
+    </p>
+  </div>
+<% } %>

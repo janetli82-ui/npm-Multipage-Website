@@ -1,0 +1,16 @@
+<% if (locals.streetObject) { %>
+  <div class='section_two'>
+    <h3><%= streetObject.type %></h3>
+    <img src="<%= streetObject.icon %>" alt="streefood icon" width="30">
+    <p>Simple introduce: <%= streetObject.intro %></p>
+    <p>Famous dishes: <%= streetObject.famous %></p>
+    <p>
+      My recommendation:
+      <% streetObject.snack.forEach(food => { %>
+        <a href="<%= currentPath %>/<%= food.name %>" class="item">
+          <%= food.name %>
+        </a>
+      <% }) %>
+    </p>
+  </div>
+<% } %>

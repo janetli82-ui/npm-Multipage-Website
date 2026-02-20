@@ -1,0 +1,11 @@
+<%- include("../partials/head.ejs") %>
+<body>
+  <%- include("../partials/header.ejs") %>
+  <main class="<%= mainClassName %>">
+    <% if (locals.pageType) { %>
+      <%- include(`../partials/${pageType}.ejs`) %>
+    <% } %>
+  </main>
+  <%- include("../partials/footer.ejs") %>
+</body>
+</html>

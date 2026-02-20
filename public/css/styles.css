@@ -1,0 +1,178 @@
+*{
+  box-sizing: border-box;
+}
+
+html{
+  height: 100vh;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  font-family:cursive;
+  height: 100%;
+  margin: 0;
+  width: 100%;
+}
+
+.header{
+  align-items: center;
+  background-color: #7a0f12;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.header_title,.sub_title{
+  color: #d4af37;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.header img{
+   border-radius: 50%;
+   height: 60px;
+   width: 60px;
+}
+
+.menu{
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu_item{
+  border: 2px solid white;
+  border-radius: 12px;
+  color: #d4af37;
+  font-size: 1.1rem;
+  padding: 10px;
+  text-decoration: none;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.active{
+   background-color:#0f2e2e;
+}
+
+.main{
+  background-color: #1e2b3a;
+  flex:1;
+}
+
+.category{
+  background-image:url("/images/cuisine-bgc2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position:center;
+  color: #000;
+  display:flex;
+  flex:1;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+}
+
+.category p{
+  color: #2D2D2D;
+  font-size: 0.8rem;
+  padding: 10px;
+  text-align: start;
+}
+
+.a_title{
+  color: #d4af37;
+  line-height: 105px;
+}
+
+.section_one,.section_two {
+  border: 3px solid #a59b91;
+  border-radius: 12px;
+  margin: 10px;
+  width: 156%;
+}
+
+.section_one img{
+  float: left;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.section_two{
+  width: 22%;
+  text-align: center;
+}
+
+.item{
+  color: rgb(187, 32, 218);
+  display: block;
+  font-size: 12px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+.subpage{
+  text-align: center;
+}
+
+.subpage img{
+  height: 249px;
+  width: 186px;
+}
+
+.footer{
+  background-color: #7a0f12;
+}
+
+.footer p{
+  color: #d4af37;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+@media (max-width:789px) {
+  .category{
+    flex-direction: column;
+  }
+  .section_one, .section_two{
+    width: 93%;
+  }
+}
+
+/* swiper-slide */
+    html,
+    body {
+      height: 100%;
+      position: relative;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      padding-top: 50px;
+      padding-bottom: 50px;
+      width: 100%;
+    }
+
+    .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      height: 300px;
+      width: 300px;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+ 

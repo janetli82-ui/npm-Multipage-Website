@@ -1,0 +1,8 @@
+<% if(locals.cuisineArray) { %>
+  <% cuisineArray.forEach(cuisine => { %>
+    <div class='section_two'>
+      <h3><a href="<%= currentPath %>/<%= cuisine.type %>" class="a_title"><%= cuisine.type %></a></h3>
+      <img src="<%= cuisine.icon %>" alt="cuisine icon" width="30">
+    </div>
+  <% }) %>
+<% } %>
