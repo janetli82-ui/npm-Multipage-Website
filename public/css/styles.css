@@ -118,8 +118,8 @@ body{
 }
 
 .subpage img{
-  height: 249px;
-  width: 186px;
+  height: auto;
+  max-width: 100%;
 }
 
 .footer{
